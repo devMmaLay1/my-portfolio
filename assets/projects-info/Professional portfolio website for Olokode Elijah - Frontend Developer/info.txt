@@ -1,0 +1,26 @@
+project name : Olokode Elijah Portfolio
+
+Short bio : Professional portfolio website for Olokode Elijah - Frontend Developer
+
+About : This portfolio showcases Elijah's skills, projects, and experience as a frontend developer with 3 years of experience building responsive, user-friendly web applications.
+
+Tools : HTML5 - Semantic structure
+Tailwind CSS - Responsive styling
+Vanilla JavaScript (ES6) - Interactive functionality
+Font Awesome - Icons
+EmailJS - Contact form functionality (to be implemented)
+
+features : Responsive design (mobile-first)
+Smooth scrolling navigation
+Clean, professional aesthetic
+Project showcase with carousel on mobile
+Contact form integration
+SEO optimized
+Accessibility compliant
+
+project stauts : Live
+
+project type : website
+
+live link : https://devmmalay1.github.io/Olokode-Elijah-Portfolio/
+GitHub link : https://github.com/devMmaLay1/Olokode-Elijah-Portfolio.git

@@ -1,0 +1,56 @@
+project name : Crunchy Delights
+
+Short bio : Crunchy Delights - A company that creates delicious, healthy snacks made with love and the finest natural ingredients. They offer a range of all-natural snacks that are as good for you as they are delicious.
+
+About :Discover healthy recipes, cooking tips, and delicious meal ideas at Crunchy Delights. Fresh, nutritious, and easy recipes that make clean eating fun.
+
+Tools :
+HTML5
+CSS3
+JavaScript
+Google Fonts (Inter font family)
+Font Awesome Icons
+
+features :Key Features of Crunchy Delights Website
+1. Responsive Design
+Mobile-friendly layout with hamburger menu for mobile devices
+Responsive grid layouts for features and recipes
+2. Modern UI Components
+Clean, attractive hero section with call-to-action
+Feature cards highlighting key selling points
+Recipe cards with detailed nutrition information
+Newsletter subscription form
+3. Recipe/Blog Section
+Recipe cards with images, categories, and descriptions
+Expandable nutrition information for each recipe
+Save recipe functionality
+Print recipe option
+"View All Recipes" button linking to blog page
+4. Key Selling Points Highlighted
+All-natural ingredients (no artificial additives)
+Worldwide shipping with free shipping over $50
+Exclusive flavor combinations
+5. User Engagement Features
+Newsletter subscription with email validation
+Social media integration in footer
+Interactive elements (save/print recipes)
+6. Performance & Accessibility
+Proper semantic HTML structure
+ARIA labels for accessibility
+Font Awesome icons for visual enhancement
+Google Fonts integration
+7. Navigation
+Clear navigation with links to key sections
+"Shop Now" button in header
+Comprehensive footer with multiple link categories
+8. Marketing Elements
+Prominent discount offer (15% off first order)
+Product-focused messaging
+Clear calls-to-action throughout
+project stauts : Live
+
+project type : website
+
+live link :https://devmmalay1.github.io/-Crunchy-Delights-v1/
+ hover live demo link :https://devmmalay1.github.io/-Crunchy-Delights-v1/
+ GitHub link : https://github.com/devMmaLay1/-Crunchy-Delights-v1.git

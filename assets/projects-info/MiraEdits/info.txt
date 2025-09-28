@@ -1,0 +1,37 @@
+project name : MiraEdits
+
+Short bio : A high-performance, mobile-first portfolio website showcasing professional video editing services with comprehensive performance optimizations.
+
+About : A modern, mobile-friendly portfolio website for a professional video editor, featuring a project gallery, service details, and a contact form.
+
+Tools :
+TAKE A LOOK AT THE WEBSITE TO FIND THE TOOLS USED IN BULIDING IT (https://devmmalay1.github.io/MiraEdits/
+)
+
+
+features : Hero Section: Dynamic video background with mobile optimization
+About Section: Skills showcase with interactive elements
+ Services Section: Detailed service offerings with pricing
+ Work Portfolio: Filterable project gallery
+ Contact Section: Form validation with real-time feedback
+Performance Features
+ Lazy Loading: Images and videos load as needed
+ WebP Support: Modern image formats with fallbacks
+ Video Optimization: Multiple formats for browser compatibility
+ Responsive Images: Device-specific image loading
+ Critical Resource Preloading: Faster initial page load
+ Production Minification: Optimized CSS and JavaScript
+User Experience
+ Dark/Light Mode: System preference detection
+ Mobile Navigation: Touch-friendly hamburger menu
+ Smooth Scrolling: Enhanced page navigation
+ Loading States: Visual feedback during interactions
+ Error Handling: Graceful fallbacks for failed resources
+
+project stauts : Live
+
+project type : website
+
+live link :https://devmmalay1.github.io/MiraEdits/
+hover live demo link : https://devmmalay1.github.io/MiraEdits/
+GitHub link : https://github.com/devMmaLay1/MiraEdits.git

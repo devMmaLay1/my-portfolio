@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mma_Lay - Nigerian Developer Portfolio. Mobile app development with Kotlin, UI/UX design with Figma, and modern web development.">
+    <title>Mma_Lay - Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container">
+            <div class="nav-content">
+                <!-- MM Logo -->
+                <div class="mm-logo" tabindex="0" role="button" aria-label="Mma_Lay Logo - Go to top">
+                    <span class="mm-letter first">M</span>
+                    <span class="mm-letter second">M</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a href="#home" class="nav-link" role="menuitem"><i class="fas fa-home"></i> Home</a></li>
+                    <li role="none"><a href="#about" class="nav-link" role="menuitem"><i class="fas fa-user"></i> About</a></li>
+                    <li role="none"><a href="#skills" class="nav-link" role="menuitem"><i class="fas fa-code"></i> Skills</a></li>
+                    <li role="none"><a href="#contact" class="nav-link" role="menuitem"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li role="none"><a href="./projects.html" class="nav-link" role="menuitem"><i class="fas fa-folder-open"></i> Projects</a></li>
+                </ul>
+
+                <!-- Dark Mode Toggle -->
+                <button class="dark-mode-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-menu" aria-hidden="true">
+            <ul class="mobile-nav-links" role="menu">
+                <li role="none"><a href="#home" class="mobile-nav-link" role="menuitem"><i class="fas fa-home"></i> Home</a></li>
+                <li role="none"><a href="#about" class="mobile-nav-link" role="menuitem"><i class="fas fa-user"></i> About</a></li>
+                <li role="none"><a href="#skills" class="mobile-nav-link" role="menuitem"><i class="fas fa-code"></i> Skills</a></li>
+                <li role="none"><a href="#contact" class="mobile-nav-link" role="menuitem"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li role="none"><a href="./projects.html" class="mobile-nav-link" role="menuitem"><i class="fas fa-folder-open"></i> Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Floating Theme Panel -->
+    <div class="floating-theme-panel" id="floating-theme-panel">
+        <button class="theme-panel-toggle" id="theme-panel-toggle" aria-label="Toggle Theme Panel">
+            <i class="fas fa-palette"></i>
+        </button>
+        <div class="theme-panel-content" id="theme-panel-content">
+            <div class="theme-panel-header">
+                <h4>Choose Theme</h4>
+                <button class="theme-panel-close" id="theme-panel-close" aria-label="Close Theme Panel">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Dark Mode Toggle inside Theme Panel -->
+            <div class="theme-dark-mode-section">
+                <button class="theme-dark-mode-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                    <span>Dark Mode</span>
+                </button>
+            </div>
+
+            <div class="theme-options">
+                <button class="theme-option active" data-theme="default" title="Default Purple">
+                    <div class="theme-preview default-preview"></div>
+                    <span>Purple</span>
+                </button>
+                <button class="theme-option" data-theme="ocean" title="Ocean Blue">
+                    <div class="theme-preview ocean-preview"></div>
+                    <span>Ocean</span>
+                </button>
+                <button class="theme-option" data-theme="sunset" title="Sunset Orange">
+                    <div class="theme-preview sunset-preview"></div>
+                    <span>Sunset</span>
+                </button>
+                <button class="theme-option" data-theme="forest" title="Forest Green">
+                    <div class="theme-preview forest-preview"></div>
+                    <span>Forest</span>
+                </button>
+                <button class="theme-option" data-theme="gray" title="Elegant Gray">
+                    <div class="theme-preview gray-preview"></div>
+                    <span>Gray</span>
+                </button>
+                <button class="theme-option" data-theme="gold" title="Rich Gold">
+                    <div class="theme-preview gold-preview"></div>
+                    <span>Gold</span>
+                </button>
+                <button class="theme-option" data-theme="cyan" title="Neon Cyan">
+                    <div class="theme-preview cyan-preview"></div>
+                    <span>Cyan</span>
+                </button>
+                <button class="theme-option" data-theme="magenta" title="Electric Magenta">
+                    <div class="theme-preview magenta-preview"></div>
+                    <span>Magenta</span>
+                </button>
+                <button class="theme-option" data-theme="midnight" title="Midnight Blue">
+                    <div class="theme-preview midnight-preview"></div>
+                    <span>Midnight</span>
+                </button>
+                <button class="theme-option" data-theme="rose-gold" title="Rose Gold">
+                    <div class="theme-preview rose-gold-preview"></div>
+                    <span>Rose Gold</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" role="region" aria-label="Hero Section">
+        <div id="particles-js" aria-hidden="true"></div>
+        <div class="hero-content" tabindex="0" aria-label="Introduction">
+            <div class="hero-profile" data-aos="zoom-in" data-aos-delay="100">
+                <div class="profile-image-container">
+                    <img src="./assets/images/mmaAnime1.png" alt="Mma_Lay Profile" class="hero-profile-img">
+                    <div class="profile-ring"></div>
+                    <div class="profile-glow"></div>
+                </div>
+            </div>
+            <h1 class="hero-greeting" data-aos="fade-up" data-aos-delay="300" tabindex="0">Hi, I'm</h1>
+            <h2 class="hero-name" data-aos="fade-up" data-aos-delay="400" tabindex="0">
+                <span class="gradient-text">Mma_Lay</span>
+            </h2>
+            <div class="hero-title" data-aos="fade-up" data-aos-delay="600">
+                <span class="typing-text" aria-live="polite" aria-atomic="true"></span>
+            </div>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="800" tabindex="0">
+               I’m a Nigerian developer focused on building sleek mobile apps with Kotlin, creating intuitive designs in Figma, and delivering engaging web experiences.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="1000">
+                <a href="./projects.html" class="cta-primary" tabindex="0" aria-label="View My Work">
+                    <i class="fas fa-code"></i>View My Work
+                </a>
+                <button class="cta-secondary" onclick="window.scrollToSection && window.scrollToSection('contact')"
+                    tabindex="0" aria-label="Get In Touch">
+                    <i class="fas fa-envelope"></i>Get In Touch
+                </button>
+            </div>
+        </div>
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator" aria-label="Scroll down to explore">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-intro" data-aos="fade-up">
+                    I'm a passionate developer from <span class="flag-icon">🇳🇬</span> <strong>Nigeria</strong>,
+                    dedicated to creating exceptional digital experiences that make a difference.
+                </div>
+
+                <div class="stats-grid" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span>
+                        <span class="stat-label">Projects In Progress</span>
+                    </div>
+                </div>
+
+                <div class="skills-list" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-item">
+                        <span class="skill-icon"><i class="fab fa-android"></i></span>
+                        <span class="skill-text">Native App Development<br><small>Kotlin & Android Studio</small></span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-icon"><i class="fab fa-figma"></i></span>
+                        <span class="skill-text">UI/UX Design<br><small>Figma & Design Systems</small></span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-icon"><i class="fas fa-code"></i></span>
+                        <span class="skill-text">Frontend Development<br><small>Modern Web Technologies</small></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills/Tech Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Technologies I Use</h2>
+            <div class="tech-carousel-container" data-aos="fade-up" data-aos-delay="200">
+                <!-- First Row - Moving Left -->
+                <div class="tech-carousel" id="tech-carousel-1">
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/44926f43f6a0d183b5965bebd1e77069ab00c26a/topics/android-studio/android-studio.png"
+                            alt="Android Studio">
+                        <span class="tech-name">Android Studio</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kotlin_Icon.png/512px-Kotlin_Icon.png"
+                            alt="Kotlin">
+                        <span class="tech-name">Kotlin</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/05d0f0dfceafd861bdf2b53559399dae7b2e2d8b/topics/figma/figma.png"
+                            alt="Figma">
+                        <span class="tech-name">Figma</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png"
+                            alt="HTML5">
+                        <span class="tech-name">HTML5</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/512px-CSS3_logo_and_wordmark.svg.png"
+                            alt="CSS3">
+                        <span class="tech-name">CSS3</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/512px-Unofficial_JavaScript_logo_2.svg.png"
+                            alt="JavaScript">
+                        <span class="tech-name">JavaScript</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/512px-Bootstrap_logo.svg.png"
+                            alt="Bootstrap">
+                        <span class="tech-name">Bootstrap</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://3.bp.blogspot.com/-VVp3WvJvl84/X0Vu6EjYqDI/AAAAAAAAPjU/ZOMKiUlgfg8ok8DY8Hc-ocOvGdB0z86AgCLcBGAsYHQ/s1600/jetpack%2Bcompose%2Bicon_RGB.png"
+                            alt="Jetpack Compose">
+                        <span class="tech-name">Jetpack Compose</span>
+                    </div>
+                    <!-- Duplicate items for seamless loop -->
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/44926f43f6a0d183b5965bebd1e77069ab00c26a/topics/android-studio/android-studio.png"
+                            alt="Android Studio">
+                        <span class="tech-name">Android Studio</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kotlin_Icon.png/512px-Kotlin_Icon.png"
+                            alt="Kotlin">
+                        <span class="tech-name">Kotlin</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/05d0f0dfceafd861bdf2b53559399dae7b2e2d8b/topics/figma/figma.png"
+                            alt="Figma">
+                        <span class="tech-name">Figma</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png"
+                            alt="HTML5">
+                        <span class="tech-name">HTML5</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/512px-CSS3_logo_and_wordmark.svg.png"
+                            alt="CSS3">
+                        <span class="tech-name">CSS3</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/512px-Unofficial_JavaScript_logo_2.svg.png"
+                            alt="JavaScript">
+                        <span class="tech-name">JavaScript</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/512px-Bootstrap_logo.svg.png"
+                            alt="Bootstrap">
+                        <span class="tech-name">Bootstrap</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://3.bp.blogspot.com/-VVp3WvJvl84/X0Vu6EjYqDI/AAAAAAAAPjU/ZOMKiUlgfg8ok8DY8Hc-ocOvGdB0z86AgCLcBGAsYHQ/s1600/jetpack%2Bcompose%2Bicon_RGB.png"
+                            alt="Jetpack Compose">
+                        <span class="tech-name">Jetpack Compose</span>
+                    </div>
+                </div>
+
+                <!-- Second Row - Moving Right -->
+                <div class="tech-carousel reverse" id="tech-carousel-2">
+                    <div class="tech-item">
+                        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+                            alt="GitHub">
+                        <span class="tech-name">GitHub</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://firebase.google.com/static/images/brand-guidelines/logo-logomark.png"
+                            alt="Firebase">
+                        <span class="tech-name">Firebase</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://logos-world.net/wp-content/uploads/2022/07/Java-Logo.png" alt="Java">
+                        <span class="tech-name">Java</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/44926f43f6a0d183b5965bebd1e77069ab00c26a/topics/android-studio/android-studio.png"
+                            alt="Android Studio">
+                        <span class="tech-name">Android Studio</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kotlin_Icon.png/512px-Kotlin_Icon.png"
+                            alt="Kotlin">
+                        <span class="tech-name">Kotlin</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/05d0f0dfceafd861bdf2b53559399dae7b2e2d8b/topics/figma/figma.png"
+                            alt="Figma">
+                        <span class="tech-name">Figma</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png"
+                            alt="HTML5">
+                        <span class="tech-name">HTML5</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/512px-CSS3_logo_and_wordmark.svg.png"
+                            alt="CSS3">
+                        <span class="tech-name">CSS3</span>
+                    </div>
+                    <!-- Duplicate items for seamless loop -->
+                    <div class="tech-item">
+                        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+                            alt="GitHub">
+                        <span class="tech-name">GitHub</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://firebase.google.com/static/images/brand-guidelines/logo-logomark.png"
+                            alt="Firebase">
+                        <span class="tech-name">Firebase</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://logos-world.net/wp-content/uploads/2022/07/Java-Logo.png" alt="Java">
+                        <span class="tech-name">Java</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/44926f43f6a0d183b5965bebd1e77069ab00c26a/topics/android-studio/android-studio.png"
+                            alt="Android Studio">
+                        <span class="tech-name">Android Studio</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kotlin_Icon.png/512px-Kotlin_Icon.png"
+                            alt="Kotlin">
+                        <span class="tech-name">Kotlin</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://raw.githubusercontent.com/github/explore/05d0f0dfceafd861bdf2b53559399dae7b2e2d8b/topics/figma/figma.png"
+                            alt="Figma">
+                        <span class="tech-name">Figma</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png"
+                            alt="HTML5">
+                        <span class="tech-name">HTML5</span>
+                    </div>
+                    <div class="tech-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/512px-CSS3_logo_and_wordmark.svg.png"
+                            alt="CSS3">
+                        <span class="tech-name">CSS3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Let's Work Together</h2>
+            <div class="contact-content" data-aos="fade-up" data-aos-delay="200">
+                <p class="contact-description">
+                    Ready to bring your ideas to life? Let's create something amazing together!
+                </p>
+                <div class="contact-info">
+                    <a href="mailto:devMmalay@gmail.com" class="contact-item"
+                        onclick="trackContactInteraction('email')">
+                        <i class="fas fa-envelope"></i>
+                        <span>devMmalay@gmail.com</span>
+                    </a>
+                    <a href="tel:+234906749235" class="contact-item" onclick="trackContactInteraction('phone')">
+                        <i class="fas fa-phone"></i>
+                        <span>+234 906 749 2355</span>
+                    </a>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lagos, Nigeria 🇳🇬</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div id="footer-particles" class="footer-particles"></div>
+        <div class="footer-overlay"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="mm-logo-footer">
+                        <span class="mm-letter-footer first">M</span>
+                        <span class="mm-letter-footer second">M</span>
+                    </div>
+                    <p class="footer-tagline">Crafting exceptional digital experiences</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/devMmaLay1" class="social-link" title="GitHub" data-aos="zoom-in"
+                        data-aos-delay="100" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                        <span class="social-tooltip">GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/devmmalay1" class="social-link" title="LinkedIn"
+                        data-aos="zoom-in" data-aos-delay="200" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin"></i>
+                        <span class="social-tooltip">LinkedIn</span>
+                    </a>
+                    <a href="https://www.instagram.com/mmalay55/" class="social-link" title="Instagram"
+                        data-aos="zoom-in" data-aos-delay="300" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                        <span class="social-tooltip">Instagram</span>
+                    </a>
+                    <a href="https://wa.me/2349067492355" class="social-link" title="WhatsApp" data-aos="zoom-in"
+                        data-aos-delay="400" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="social-tooltip">WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 devMmalay1. All rights reserved.</p>
+                <p class="made-with">Made with <span class="heart">❤️</span> in Nigeria <span class="flag">🇳🇬</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
