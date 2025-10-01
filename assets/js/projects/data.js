@@ -245,6 +245,41 @@ const projectData = [
         liveDemoUrl: "https://devmmalay1.github.io/LEX---Premium-Sneaker-Collection/",
         githubUrl: "https://github.com/devMmaLay1/LEX---Premium-Sneaker-Collection.git",
         detailsUrl: "#"
+    },
+    {
+        id: 11,
+        title: "Fintra - Banking",
+        description: "Fintra is a modern banking website that provides secure, fast, and reliable online banking services designed for today's digital world.",
+        longDescription: "Fintra is a modern banking landing page designed with cutting-edge web technologies. It features a responsive, professional layout tailored for financial services, including sections for the hero value proposition, features, testimonials, trusted partners, and team profiles. The design highlights security, usability, and innovation, with smooth animations, interactive elements, and a cohesive blue–purple color palette that delivers a sleek, contemporary banking experience for individuals and businesses alike.",
+        category: "websites",
+        image: "./assets/projects-info/Fintra Banking Landing Page/imgs/coverimage.png",
+        images: [
+            "./assets/projects-info/Fintra Banking Landing Page/imgs/coverimage.png",
+            "./assets/projects-info/Fintra Banking Landing Page/imgs/thumbnail1.png",
+            "./assets/projects-info/Fintra Banking Landing Page/imgs/thumbnail2.png",
+            "./assets/projects-info/Fintra Banking Landing Page/imgs/thumbnail3.png"
+        ],
+        status: "live",
+        type: "Website",
+        typeIcon: "fas fa-globe",
+        tags: ["Tailwind CSS", "Alpine.js", "AOS", "Lucide Icons", "Swiper.js", "Lenis", "GSAP", "Sonner", "Google Fonts"],
+        features: [
+            "Fully Responsive Design: Mobile-first approach with breakpoints for all device sizes",
+            "Interactive Navigation: Mega dropdown menu with hover effects and smooth transitions",
+            "Animated Components: Scroll-triggered animations using AOS library",
+            "Smooth Scrolling: Enhanced scrolling experience with Lenis",
+            "Testimonial Carousel: Swiper.js implementation for customer testimonials",
+            "Modern UI Components: Cards, buttons, and interactive elements with hover effects",
+            "Gradient Text Effects: Custom brand text gradients matching the logo colors",
+            "Social Media Integration: Footer with social media links",
+            "Accessibility Features: Proper semantic HTML, ARIA labels, and focus states",
+            "Performance Optimized: Font preloading and efficient CSS/JS delivery",
+            "Cross-Browser Compatibility: Vendor prefixing and modern CSS features",
+            "Modular Architecture: Well-organized code structure with separation of concerns"
+        ],
+        liveDemoUrl: "https://fintrabanking.vercel.app/",
+        githubUrl: "https://github.com/devMmaLay1/Fintra-Banking-Landing-Page.git",
+        detailsUrl: "#"
     }
 ];
 
